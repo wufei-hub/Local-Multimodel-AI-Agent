@@ -1,3 +1,13 @@
+
+演示视频（7分钟）
+由于文件太大我放在百度网盘里了，地址如下：通过网盘分享的文件：meeting_03.mp4
+链接: https://pan.baidu.com/s/1COdP42xqoqjogbnZhGmQZw 提取码: 6666 
+--来自百度网盘超级会员v3的分享
+<img width="576" height="414" alt="image" src="https://github.com/user-attachments/assets/fe8f22b0-2b9f-4627-8ade-a973afaf98fe" />
+<img width="1079" height="720" alt="image" src="https://github.com/user-attachments/assets/90120c1b-538b-4cfe-a8e3-b71dcf28e5e7" />
+
+
+
 一、智能文献管理（Paper Management）
 1️⃣ 添加并自动分类单篇论文
 
